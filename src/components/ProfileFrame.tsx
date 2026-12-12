@@ -65,15 +65,6 @@ export function ProfileFrame() {
             aria-hidden="true"
             className="absolute inset-0 bg-linear-to-t from-bg/70 via-transparent to-transparent"
           />
-          {!hasPhoto && (
-            <div className="absolute inset-x-4 bottom-4 flex items-center gap-2 rounded-xl border border-line bg-bg/60 px-3 py-2 text-xs text-muted backdrop-blur-md">
-              <ImagePlus
-                className="size-4 shrink-0 text-accent-blue"
-                aria-hidden="true"
-              />
-              <span>Your photo goes here — see src/data/profile.ts</span>
-            </div>
-          )}
         </div>
       </div>
 
