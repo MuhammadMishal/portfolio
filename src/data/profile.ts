@@ -13,10 +13,10 @@ export const profile: Profile = {
     "I'm an aspiring software developer passionate about building modern web applications, exploring programming languages, and solving real-world problems through technology.",
 
   // TODO: add your real details below ------------------------------------
-  email: "", // e.g. "you@example.com"
-  githubUsername: "", // e.g. "octocat"  → enables live GitHub data
-  linkedinUrl: "", // e.g. "https://www.linkedin.com/in/your-handle"
-  resumeUrl: null, // put a PDF in /public and set e.g. "/resume.pdf"
+  email: "muhammadmishal0001@gmail.com", // e.g. "you@example.com"
+  githubUsername: "MuhammadMishal", // e.g. "octocat"  → enables live GitHub data
+  linkedinUrl: "https://www.linkedin.com/in/muhammad-mishal-461b8839a/", // e.g. "https://www.linkedin.com/in/your-handle"
+  resumeUrl: "/Resume.pdf", // put a PDF in /public and set e.g. "/resume.pdf"
   profileImage: null, // import a photo from src/assets and pass it here
   // ----------------------------------------------------------------------
 

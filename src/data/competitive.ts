@@ -5,6 +5,7 @@ import type { CompetitivePlatform } from "@/types";
  * Fill in your real values when you have them. `null` renders as "Not set yet".
  * Never add numbers you haven't earned — empty is fine.
  */
+const u = "Muhammad_Mishal";
 export const competitivePlatforms: readonly CompetitivePlatform[] = [
   {
     id: "codeforces",
@@ -13,8 +14,9 @@ export const competitivePlatforms: readonly CompetitivePlatform[] = [
     icon: ChartNoAxesColumn,
     accent: "blue",
     homeUrl: "https://codeforces.com",
-    profileUrl: (u) => `https://codeforces.com/profile/${encodeURIComponent(u)}`,
-    username: null,
+    profileUrl: (username) =>
+      `https://codeforces.com/profile/${encodeURIComponent(username)}`,
+    username: "Muhammad_Mishal",
     rating: null,
     problemsSolved: null,
     currentRank: null,
@@ -39,7 +41,8 @@ export const competitivePlatforms: readonly CompetitivePlatform[] = [
     icon: ChefHat,
     accent: "cyan",
     homeUrl: "https://www.codechef.com",
-    profileUrl: (u) => `https://www.codechef.com/users/${encodeURIComponent(u)}`,
+    profileUrl: (u) =>
+      `https://www.codechef.com/users/${encodeURIComponent(u)}`,
     username: null,
     rating: null,
     problemsSolved: null,
